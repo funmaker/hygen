@@ -1,0 +1,21 @@
+{
+  "name": "hygen",
+  "version": "1.0.0",
+  "description": "",
+  "main": "gen.js",
+  "type": "module",
+  "scripts": {
+    "start": "tsx gen.ts"
+  },
+  "author": "Fun Maker <funmaker95@gmail.com>",
+  "license": "MIT",
+  "dependencies": {
+    "canvas": "^3.2.3",
+    "tsx": "^4.21.0",
+    "yargs": "^18.0.0"
+  },
+  "devDependencies": {
+    "@types/node": "^25.6.1",
+    "@types/yargs": "^17.0.35"
+  }
+}
